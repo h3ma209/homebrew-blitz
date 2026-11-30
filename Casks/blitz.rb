@@ -16,6 +16,7 @@ cask "blitz" do
   end
 
   depends_on arch: :arm64
+  depends_on macos: :monterey
 
   app "Blitz.app"
   binary "#{appdir}/Blitz.app/Contents/MacOS/Blitz", target: "blitz"
