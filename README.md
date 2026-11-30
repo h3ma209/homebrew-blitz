@@ -6,11 +6,11 @@ Official Homebrew Cask tap for [Blitz](https://github.com/h3ma209/Blitz) — AI-
 
 ```bash
 brew tap h3ma209/blitz
-brew install --cask --no-quarantine blitz
+brew install --cask blitz
 ```
 
 Or in one command:
 
 ```bash
-brew install --cask --no-quarantine h3ma209/blitz/blitz
+brew install --cask h3ma209/blitz/blitz
 ```
